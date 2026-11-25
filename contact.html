@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Get in touch with Coffee. Share a question, a thought, or just say hello."
+    />
+    <title>Contact — Coffee</title>
+    <link rel="stylesheet" href="./global.css" />
+    <link rel="stylesheet" href="./varable.css" />
+    <link rel="stylesheet" href="./contact.css" />
+  </head>
+  <body class="contact-page">
+    <header class="center-content">
+      <div class="max-width nav-container">
+        <div class="logo">
+          <a href="./index.html#home" class="logo-img" aria-label="Coffee home">
+            <img src="./images/coffeee-removebg-preview.png" alt="" />
+          </a>
+          <span class="brand-name">Coffee</span>
+        </div>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-controls="primary-navigation"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="nav-link" id="primary-navigation" aria-label="Main navigation">
+          <ul>
+            <li><a href="./index.html#home">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./index.html#menu">Menu</a></li>
+            <li><a href="./Why.html">Why us</a></li>
+            <li><a href="./contact.html" aria-current="page">Contact</a></li>
+            <li>
+              <a class="nav-cart" href="./checkout.html">
+                <svg
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="4em"
+                  height="4em"
+                  viewBox="0 0 16 16"
+                >
+                  <path d="M0 0h16v16H0z" fill="none" />
+                  <g fill="#fff">
+                    <path
+                      d="M11.354 6.354a.5.5 0 0 0-.708-.708L8 8.293L6.854 7.146a.5.5 0 1 0-.708.708l1.5 1.5a.5.5 0 0 0 .708 0z"
+                    />
+                    <path
+                      d="M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607l1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4a2 2 0 0 0 0-4h7a2 2 0 1 0 0 4a2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1zm3.915 10L3.102 4h10.796l-1.313 7zM6 14a1 1 0 1 1-2 0a1 1 0 0 1 2 0m7 0a1 1 0 1 1-2 0a1 1 0 0 1 2 0"
+                    />
+                  </g>
+                </svg>
+                <span>Cart</span>
+                <span class="nav-cart-count" data-cart-count aria-live="polite">0</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="contact-hero" aria-labelledby="contact-title">
+        <div class="contact-hero-inner max-width">
+          <p class="contact-eyebrow">We’d love to hear from you</p>
+          <h1 id="contact-title">Let’s talk over <em>coffee.</em></h1>
+          <p>
+            Have a question, an idea, or a favorite order to share? Drop us a
+            note and make yourself at home.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact-content contact-container" aria-label="Contact form and information">
+        <div class="contact-intro">
+          <p class="contact-eyebrow">Say hello</p>
+          <h2>Every good conversation starts somewhere.</h2>
+          <p>
+            Tell us what’s on your mind. We’re always happy to hear from fellow
+            coffee people.
+          </p>
+          <div class="contact-aside">
+            <span aria-hidden="true">☕</span>
+            <div>
+              <h3>Looking for your next cup?</h3>
+              <p>Take a look at the menu and find a new favorite.</p>
+              <a href="./index.html#menu">Explore the menu <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+          <div class="contact-aside">
+            <span aria-hidden="true">♡</span>
+            <div>
+              <h3>New around here?</h3>
+              <p>Get to know the people and ideas behind Coffee.</p>
+              <a href="./about.html">Read our story <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="contact-form-heading">
+            <h2>Send us a note</h2>
+            <p>Fields marked with <span aria-hidden="true">*</span> are required.</p>
+          </div>
+          <div class="contact-field">
+            <label for="contact-name">Your name <span aria-hidden="true">*</span></label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="contact-field">
+            <label for="contact-email">Email address <span aria-hidden="true">*</span></label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="contact-field">
+            <label for="contact-topic">What’s this about?</label>
+            <select id="contact-topic" name="topic">
+              <option value="hello">Just saying hello</option>
+              <option value="menu">A menu question</option>
+              <option value="feedback">Feedback or an idea</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+          <div class="contact-field">
+            <label for="contact-message">Your message <span aria-hidden="true">*</span></label>
+            <textarea id="contact-message" name="message" rows="5" required></textarea>
+          </div>
+          <button class="contact-submit" type="submit">Send message <span aria-hidden="true">→</span></button>
+          <p class="contact-form-note">
+            This demo form isn’t connected to a message service yet. Submitting
+            it will not send or store your message.
+          </p>
+          <p class="contact-form-status" id="contact-form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="contact-bottom">
+        <div class="contact-container contact-bottom-inner">
+          <p class="contact-eyebrow">Until next time</p>
+          <h2>Here’s to a good cup and a little more connection.</h2>
+          <a class="contact-home-link" href="./index.html#home">Back to the home page <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main max-width">
+        <div class="footer-brand">
+          <a href="./index.html#home" class="footer-logo">Coffee<span>.</span></a>
+          <p>A little coffee. A lot of good.<br />Made with care, shared with you.</p>
+        </div>
+        <div class="footer-links">
+          <h2>Explore</h2>
+          <a href="./about.html">Our story</a>
+          <a href="./menu.html">Our menu</a>
+          <a href="./Why.html">Why coffee</a>
+        </div>
+        <div class="footer-links">
+          <h2>Come on in</h2>
+          <a href="./contact.html">Get in touch</a>
+          <a href="./index.html#home">Back to the top ↑</a>
+        </div>
+        <div class="footer-note">
+          <span aria-hidden="true">☕</span>
+          <p>Here’s to finding a little joy in your everyday cup.</p>
+        </div>
+      </div>
+      <div class="footer-bottom max-width">
+        <p>© 2026 Coffee. Made for coffee people.</p>
+        <a href="./index.html#home">Brewed with care <span aria-hidden="true">♥</span></a>
+      </div>
+    </footer>
+
+    <script src="./Add-to-cart.js"></script>
+    <script src="./js.js"></script>
+  </body>
+</html>

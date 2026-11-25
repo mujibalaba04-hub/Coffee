@@ -1,0 +1,362 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Roboto";
+  background-color: var(--primary-colordark);
+  color: white;
+}
+p {
+  font-size: 2rem;
+}
+.center-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+header {
+  box-shadow: var(--shadow-tailwind);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background-color: var(--primary-colordark);
+}
+
+.max-width {
+  width: min(calc(100% - 3.2rem), var(--max-width));
+  margin: 0 auto;
+}
+
+.nav-container {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-img img {
+  height: 7rem;
+  width: 7rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.brand-name {
+  font-size: 2.8rem;
+}
+
+.nav-link ul li {
+  font-size: 1.6rem;
+  display: inline-block;
+}
+.nav-link ul {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.nav-link ul a {
+  padding: 1rem 2rem;
+  transition: 0.3s ease;
+}
+
+.nav-link ul a.nav-cart {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.nav-cart svg {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.nav-cart-count {
+  display: inline-grid;
+  min-width: 2rem;
+  height: 2rem;
+  place-items: center;
+  padding-inline: 0.5rem;
+  border-radius: 99rem;
+  background: var(--secondary-colorlight);
+  color: var(--primary-colordark);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.nav-link ul a:hover {
+  background-color: var(--secondary-colordark);
+  color: white;
+  border-radius: var(--border-radius);
+}
+
+.nav-toggle {
+  display: none;
+  width: 4.4rem;
+  height: 4.4rem;
+  padding: 1rem;
+  border: 0;
+  border-radius: var(--border-radius);
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  display: block;
+  height: 0.2rem;
+  margin: 0.4rem 0;
+  background-color: currentColor;
+}
+
+.nav-toggle:focus-visible,
+.nav-link a:focus-visible {
+  outline: 0.2rem solid var(--secondary-colorlight);
+  outline-offset: 0.3rem;
+}
+
+@media (max-width: 760px) {
+  .nav-container {
+    padding: 1.2rem 0;
+  }
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-link {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: -1.6rem;
+    right: -1.6rem;
+    padding: 0.8rem 1.6rem 1.6rem;
+    background-color: var(--primary-colordark);
+    box-shadow: var(--shadow-tailwind);
+  }
+
+  .nav-link.is-open {
+    display: block;
+  }
+
+  .nav-link ul {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.4rem;
+  }
+
+  .nav-link ul li {
+    display: block;
+  }
+
+  .nav-link ul a {
+    display: block;
+    padding: 1.2rem 1.6rem;
+  }
+
+  .nav-link ul a.nav-cart {
+    display: flex;
+  }
+}
+
+.site-footer {
+  background: var(--primary-colordark);
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.3fr 0.75fr 0.8fr 1fr;
+  gap: 3.5rem;
+  padding-block: 5.5rem 4.5rem;
+}
+
+.footer-logo {
+  display: inline-block;
+  margin-bottom: 1.3rem;
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+
+.footer-logo span {
+  color: var(--secondary-colorlight);
+}
+
+.footer-brand p,
+.footer-note p {
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 1.4rem;
+  line-height: 1.7;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.2rem;
+}
+
+.footer-links h2 {
+  margin-bottom: 0.3rem;
+  color: var(--secondary-colorlight);
+  font-size: 1.5rem;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 1.4rem;
+}
+
+.footer-links a:hover,
+.footer-bottom a:hover {
+  color: var(--secondary-colorlight);
+}
+
+.footer-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.footer-note > span {
+  color: var(--secondary-colorlight);
+  font-size: 2.2rem;
+}
+
+.footer-bottom {
+  display: flex;
+  min-height: 6.5rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  border-top: 0.1rem solid rgba(255, 255, 255, 0.14);
+}
+
+.footer-bottom p,
+.footer-bottom a {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 1.2rem;
+}
+
+.footer-bottom a span {
+  color: var(--secondary-colorlight);
+}
+
+.footer-links a:focus-visible,
+.footer-bottom a:focus-visible {
+  outline: 0.2rem solid var(--secondary-colorlight);
+  outline-offset: 0.3rem;
+}
+
+@keyframes coffee-rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.6rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-section .left,
+  .menu-hero-copy,
+  .about-hero-copy,
+  .why-hero-copy,
+  .contact-hero,
+  .checkout-hero .checkout-container {
+    animation: coffee-rise-in 0.65s ease both;
+  }
+
+  .hero-section .right,
+  .menu-hero-art,
+  .about-hero-image,
+  .why-hero-art {
+    animation: coffee-rise-in 0.75s ease 0.12s both;
+  }
+
+  .product-card,
+  .feature-card,
+  .about-value-card,
+  .why-value-card,
+  .checkout-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .product-card:hover,
+  .feature-card:hover,
+  .about-value-card:hover,
+  .why-value-card:hover,
+  .checkout-card:hover {
+    transform: translateY(-0.4rem);
+    box-shadow: 0 1.2rem 3rem rgba(53, 28, 22, 0.12);
+  }
+
+  .product-image img {
+    transition: transform 0.35s ease;
+  }
+
+  .product-card:hover .product-image img {
+    transform: scale(1.04);
+  }
+}
+
+@media (max-width: 900px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 3.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.8rem 2rem;
+    padding-block: 4rem 3rem;
+  }
+
+  .footer-brand,
+  .footer-note {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-block: 1.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

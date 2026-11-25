@@ -1,0 +1,8 @@
+:root {
+  --primary-colorlight: #de1135;
+  --primary-colordark: #a80e2a;
+  --secondary-colorlight: #ffd966;
+  --secondary-colordark: #f6bc2f;
+  --border-radius: 10rem;
+  --max-width: 1100px;
+}
