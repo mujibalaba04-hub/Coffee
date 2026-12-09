@@ -95,6 +95,22 @@ main {
 
 
 
+@keyframes bounceAnimation {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-30px); }
+}
+
+.right img {
+  animation-name: bounceAnimation;
+  animation-duration: 2.8s;
+  animation-timing-function: ease-in-out;
+  animation-delay: 0.4s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-fill-mode: both;
+}
+
+
 
 .section-wrap {
   width: min(calc(100% - 3.2rem), 110rem);
